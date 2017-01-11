@@ -1,6 +1,10 @@
 Welcome to the BLOCKLOG wiki!
 
-_**BLOCKLOG = FREE AUTONOMOUS OPEN DECENTRALIZED BLOGGING NETWORK**_
+BLOCKLOG:
+
+FREE AUTONOMOUS OPEN DECENTRALIZED BLOGGING NETWORK
+
+GLOBAL DAPP-BACK-END-LOGS SYSTEM
 
 ### 
 
@@ -53,6 +57,14 @@ Your blog will be an independent contract controlled only by you.
 Humanity can now access it via Ethereum Wallet, or more comfortably with BLOCKLOG READER, the first and coolest OPEN LOGS SYSTEM on the planet.
 
 BLOCKLOG can be used also to manage your Blog and make new posts (logs).
+
+## 
+
+You may think at BLOCKLOG as something similar to twitter, but with a difference.
+In Twitter you have a home where you follow people, in **BLOCKLOG** you have **2 HOMES** (!!) , one in order to follow **PEOPLE**, the other one in order to follow sensible **DAPPS BACKEND LOGS**.
+
+## 
+
 
 Later, once swarm will be accessible, your blog will be ready to deposit your post-content there.
 At the moment, while everything is transforming around us, BLOCKLOG already offers you a basic solution.
