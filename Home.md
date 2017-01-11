@@ -8,7 +8,7 @@ Welcome to the BLOCKLOG wiki!
 
 ### 
 
-**The story behind BLOCKLOG. (and its smart-contracts)**
+**The story behind BLOCKLOG (and its smart-contracts):**
 
 At the beginning I had a set of smart contracts working together, and a bunch of SUSPICIOUS users.
 
