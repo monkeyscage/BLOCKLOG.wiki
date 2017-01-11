@@ -1,5 +1,7 @@
 Welcome to the BLOCKLOG wiki!
 
+BLOCKLOG = FREE AUTONOMOUS OPEN DECENTRALIZED BLOGGING NETWORK
+
 **The story behind BLOCKLOG.**
 
 At the beginning I had a set of smart contracts working together, and a bunch of SUSPICIOUS users.
