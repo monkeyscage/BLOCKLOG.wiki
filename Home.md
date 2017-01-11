@@ -35,7 +35,7 @@ The second step was to create a **VERY STANDARD BACK END** I will put in all my 
 
 All my customers, jumping from one dapp to another, will recognize my standard BACK-END-LOGS-READER and will feel more comfortable.
 
-Now they will be faster in tracking my dapps-back-ends, since they don't have to digg inside a blockexplor any more, they just se a clean TRUSTLESS list of SENSIBLE OPERATIONS.
+Now they will be faster in tracking my dapps-back-ends, since they don't have to digg inside a blockexplor any more, they just see a clean TRUSTLESS list of SENSIBLE OPERATIONS directly via backend.
 
 # 
 
@@ -50,6 +50,7 @@ Now you can really track 10/100/1000 dapps-back-ends, and every time someone per
 # 
 
 Later, I asked myself what would happen if you take the standard LOGS-MEMORY-CODE (to be copy/pasted in your dapp) and you simply put it in an empty contract.
+
 Oh, well... since the contract is empty, it isn't going to produce any log... but of course... you could push some logs manually.... and here you go! now BLOCKLOG is the most open BLOGGING system on the Ethereum Platform.
 
 You can use THOT to generate your standard blog.
@@ -61,6 +62,8 @@ BLOCKLOG can be used also to manage your Blog and make new posts (logs).
 ## 
 
 You may think at BLOCKLOG as something similar to twitter, but with a difference.
+In Twitter all accounts are inside Twitter and belong to Twitter.
+In BLOCKLOG all accounts are spread on the Ethereum blockchain and belong to their owners.
 In Twitter you have a home where you follow people, in **BLOCKLOG** you have **2 HOMES** (!!) , one in order to follow **PEOPLE**, the other one in order to follow sensible **DAPPS BACKEND LOGS**.
 
 ## 
