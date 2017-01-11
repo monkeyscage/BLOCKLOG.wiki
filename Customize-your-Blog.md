@@ -4,7 +4,7 @@ BLOCKLOG blogs contain the variable:
 
 `address public owner;`
 
-Every contracts containing this variable have an associated memory on a public contract called Alpha Layer, accessible to all. (I suggest you to always add the public owner variable in all your contracts!)
+Every contracts containing this variable have an associated memory on a public contract called Alpha Layer, accessible by all the people and all the contracts. (**I suggest you to always add the STANDARD _public owner_ variable in all your contracts!**)
 
 Only the OWNER of the contract can manipulate its informations on the Alpha Layer.
 
