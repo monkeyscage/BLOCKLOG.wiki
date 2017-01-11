@@ -25,7 +25,7 @@ What are these **SENSIBLE OPERATIONS** we talk about?
 
 _Example:_ you run a huge market, and you decide to change the basic fees (that's a huge change in your market), and you communicate it to all your sellers in your platform. They all jump to a block explorer to see the transaction you performed and to check what you do. This rare but IMPORTANT kind of events must be always tracked, beeing a SENSIBLE PROBLEM.
 
-_Example 2:_ you have a set of smart contracts working together, and acommunity reliying on them, and when you substitute one of the contracts you can make tricks. The act of substituting one of those modules, is a SENSIBLE OPERATION.
+_Example 2:_ you have a set of smart contracts working together, and a community relying on them, and when you substitute one of the contracts you can make tricks. The act of substituting one of those modules, is a SENSIBLE OPERATION.
 
 _Similar situations exists in DAOs_ ,where someone may have the key of some modules (the developers? the admins voted by the community?), and the community needs to track their actions.
 
@@ -39,9 +39,9 @@ Now they will be faster in tracking my dapps-back-ends, since they don't have to
 
 # 
 
-The third step was to bring this concept to the extreme, and to publish the BACK-END-LOGS-READER and the STANDARD LOGS-MEMORY-CODE and make it available to all the commmunity.
+The third step was to bring this concept to the extreme, and to publish the BACK-END-LOGS-READER and the STANDARD LOGS-MEMORY-CODE (few raws to copy/paste at the end of your contract) and make it available to all the commmunity.
 
-Now, using the BACK-END-LOGS-READER, you can watch any standard-logs-dapp-memory, and actually you can do more:
+Now, using the BACK-END-LOGS-READER, you can watch any _standard-logs-memory_, and actually you can do more:
 
 You can follow them like you follow people in twitter!
 
