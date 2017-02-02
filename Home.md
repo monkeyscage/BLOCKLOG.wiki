@@ -37,21 +37,23 @@ All my customers, jumping from one dapp to another, will recognize my standard B
 
 Now they will be faster in tracking my dapps-back-ends, since they don't have to digg inside a blockexplor any more, they just see a clean TRUSTLESS list of SENSIBLE OPERATIONS directly via backend.
 
+All other transactions aren't saved into the logs memory, for those, you can use a blockexplorer.
+
 # 
 
-The third step was to bring this concept to the extreme, and to publish the BACK-END-LOGS-READER and the STANDARD LOGS-MEMORY-CODE (few raws to copy/paste at the end of your contract) and make it available to all the commmunity.
+The third step was to bring this concept to the extreme level, and to publish the BACK-END-LOGS-READER and the STANDARD LOGS-MEMORY-CODE (few raws to copy/paste at the end of your contract) and make it available to all the commmunity.
 
 Now, using the BACK-END-LOGS-READER, you can watch any _standard-logs-memory_, and actually you can do more:
 
 You can follow them like you follow people in twitter!
 
-Now you can really track 10/100/1000 dapps-back-ends, and every time someone performs a SENSIBLE OPERATION you will easy see it via your BLOCKLOG READER.
+Now you can really track 10/100/1000 dapps-back-ends, and every time someone performs a SENSIBLE OPERATION you will easy see it via your BLOCKLOG READER. You aren't going to spend your life on a blockexplorer anymore!
 
 # 
 
 Later, I asked myself what would happen if you take the standard LOGS-MEMORY-CODE (to be copy/pasted in your dapp) and you simply put it in an empty contract.
 
-Oh, well... since the contract is empty, it isn't going to produce any log... but of course... you could push some logs manually.... and here you go! now BLOCKLOG is the most open BLOGGING system on the Ethereum Platform.
+Oh, well... since the contract is empty, it isn't going to produce any log... but of course... you could push in some logs manually.... and here you go! now BLOCKLOG is the most open BLOGGING system on the Ethereum Platform.
 
 You can use THOT to generate your standard blog.
 Your blog will be an independent contract controlled only by you.
@@ -74,3 +76,5 @@ At the moment, while everything is transforming around us, BLOCKLOG already offe
 Open now your first AUTONOMOUS, INDEPENDENT, DECENTRALIZED BLOCKLOG Blog, and make your first step with me into the future.
 
 maxxflyer
+
+(BlockLog is based on AlphaLayer)
