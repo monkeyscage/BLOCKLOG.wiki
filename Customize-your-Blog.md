@@ -15,3 +15,5 @@ BLOCKLOG blogs contain the variable:
 When you access your blog using **BLOCKLOG**, and you try to _EDIT THE NAME_ of your blog, you will be directly pushed to **Alpha Layer Control Panel**, to the _memory associated to your blog address_. (more specifically to the NAME-LAYER - layer n°1)
 
 Just input your **new blog name** and you are done, close **Alpha Layer** and go back to your **BLOCKLOG Blog** (_and reload the page!_)
+
+Repeat the same operation in order to customize all possible parameters and informations.
