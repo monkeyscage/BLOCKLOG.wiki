@@ -10,7 +10,7 @@ BLOCKLOG blogs contain the variable:
 
 **Only the OWNER** of the contract can manipulate **its associated informations on the Alpha Layer**.
 
-**Alpha Layer** is an _Augmenting_ contract, **BLOCKLOG** exploits it as a referring _DataBase_.
+**Alpha Layer** is an _Augmenting_ contract, **BLOCKLOG** exploits it as a public _DataBase_.
 
 When you access your blog using **BLOCKLOG**, and you try to _EDIT THE NAME_ of your blog, you will be directly pushed to **Alpha Layer Control Panel**, to the _memory associated to your blog address_. (more specifically to the NAME-LAYER - layer n°1)
 
