@@ -39,7 +39,7 @@ _Similar situations exists in DAOs_ ,where someone may have the key of some modu
 
 _FROM THE IDEA TO THE STANDARD_
 
-The second step was to create a **VERY STANDARD BACK END** I will put in all my dapps.
+Step 2 - The second step was to create a **VERY STANDARD BACK END** I will put in all my dapps.
 
 All my customers, jumping from one dapp to another, will recognize my standard BACK-END-LOGS-READER and will feel more comfortable.
 
@@ -51,7 +51,7 @@ All other transactions aren't saved into the logs memory, for those, you can use
 
 _FROM A PERSONAL STANDARD TO A PUBLIC ONE_
 
-The third step was to bring this concept to the extreme level, and to publish the BACK-END-LOGS-READER and the STANDARD LOGS-MEMORY-CODE (few raws to copy/paste at the end of your contract) and make it available to all the commmunity.
+Step 3 - The third step was to bring this concept to the extreme level, and to publish the BACK-END-LOGS-READER and the STANDARD LOGS-MEMORY-CODE (few raws to copy/paste at the end of your contract) and make it available to all the commmunity.
 
 Now, using the BACK-END-LOGS-READER, you can watch any _standard-logs-memory_, and actually you can do more:
 
@@ -63,7 +63,7 @@ Now you can really track 10/100/1000 dapps-back-ends, and every time someone per
 
 _FROM DAPPS TO HUMAN BEINGS: THE BORN OF A SOCIAL NETWORK_
 
-Later, I asked myself what would happen if you take the standard LOGS-MEMORY-CODE (to be copy/pasted in your dapp) and you simply put it in an empty contract.
+Step 4 - Later, I asked myself what would happen if you take the standard LOGS-MEMORY-CODE (to be copy/pasted in your dapp) and you simply put it in an empty contract.
 
 Oh, well... since the contract is empty, it isn't going to produce any log... but of course... you could push in some logs manually.... and here you go! now BLOCKLOG is the most open BLOGGING system on the Ethereum Platform.
 
@@ -90,7 +90,7 @@ At the moment, while everything is transforming around us, BLOCKLOG already offe
 BlockLog is going to integrate a TOTAL TEMPLATING PHYLOSOPHY interface, according to which all blogs and all posts and, more generally, all Etherum Entities will have a chance to get a "visual skin".
 An ICO is going to be launched at the end of February 2017.
 
-Open now your first AUTONOMOUS, INDEPENDENT, DECENTRALIZED BLOCKLOG Blog, and make your first step with me into the future.
+Open now your first PERSONAL, AUTONOMOUS, INDEPENDENT, DECENTRALIZED BLOCKLOG Blog, and make your first step with me into the future.
 
 maxxflyer
 
