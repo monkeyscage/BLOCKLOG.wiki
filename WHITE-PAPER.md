@@ -97,6 +97,14 @@ The developer (maxxflyer) will keep an amount of coins equal to 20% of the coins
 
 During the ICO, you can invest only max 50 ETH at a time, this will give to all players the needed time to invest a bit. You must wait 3 blocks to invest again.
 
+Money collected during the ICO are going to be used to:
+
+1. Developement of the TOTAL TEMPLATING MACHINE.
+2. Going mobile.
+3. Building what is needed to provide an advertising platform enabling users to earn money on the traffic they produce with their blogs and their posts, and allowing advertisers to easy target a blog and to buy advertising space in real time.
+
+Templating and advertising will be ruled by bcoin.
+
 maxxflyer
 
 (BlockLog is based on AlphaLayer)
