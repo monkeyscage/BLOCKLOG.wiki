@@ -81,6 +81,8 @@ In BLOCKLOG all accounts are spread on the Ethereum blockchain and belong to the
 **BLOCKLOG** transforms Ethereum into a an **Open Cloud Of Personal Blogs**.
 In Twitter you have a home where you follow people, in **BLOCKLOG** you have **2 HOMES** (!!) , one in order to follow **PEOPLE**, the other one in order to follow sensible **DAPPS BACKEND LOGS**.
 
+Remeber, there is a big difference between the open standard with its emerging independent network and the READER system named BlockLog. BlockLog has no Database. It is just a reader, a door. You can always manage your blog directly with the Ethereum Wallet. Or, in the future, use one of the 1000 existing access doors (or build your own!).
+
 ## 
 
 
