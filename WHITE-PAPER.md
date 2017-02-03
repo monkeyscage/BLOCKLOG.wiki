@@ -95,7 +95,7 @@ So far all AlphaLayer and BlockLog work has been funded by maxxflyer and offered
 The developer (maxxflyer) will keep an amount of coins equal to 20% of the coins sold (according to the ICO smart-contract). Those coins will be used in the future for further fundings and will ensure the long term involvement of the creator.
 
 
-During the ICO, you can invest only max 50 ETH at a time, this will give to all players the needed time to invest a bit. You must wait 3 block to invest again.
+During the ICO, you can invest only max 50 ETH at a time, this will give to all players the needed time to invest a bit. You must wait 3 blocks to invest again.
 
 maxxflyer
 
