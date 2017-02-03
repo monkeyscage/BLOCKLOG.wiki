@@ -42,6 +42,49 @@ All templates will be bought/sold with bcoins
 
 # 
 
+**ENTITY BASED BLOGGING -  A NEW HORIZONT **
+
+BlockLog exploits AlphaLayer, an open public contract used as central referring metadata-base by anyone willing to build dapps. AlphaLayer is an Augmenting contract, used in order to augment any wallet or any dapp whose owner is known. (_address public owner;_)
+
+In few words, AlphaLayer establishes the standard for a basic Ethereum Entity (_address public owner;_ just be sure a contract contains that variable and the owner will be able to augment it using AlphaLayer). Thanks to AlphaLayer you can give a name to a wallet or to a specific eth address, or add a logo to a dapp etc. etc.
+
+BlockLog follows the principle, and all blogs are recognized as Ethereum Entities.
+Actually also posts are recognized as such and wallets as well (since they have an implicit owner with the password).
+
+In an Entity Based blogging system thing are a bit different than you expect.
+
+Example:
+
+1. You own a blog (an Ethereum Entity) where you add posts on a daily basis.
+2. You created a new dapp or a special smart contract. 
+3. You know your contract will last forever, so you decide to Augment it using AlphaLayer, adding a name, a description, a logo, an advertising banner and more. Now forever anyone finding your address will find also some related informations via AlphaLayer. AlphaLayer is open and all dapps should push there public metadata, so they can all share them!
+4. Now you want to make a nice post on your blog, introducing your new dapp to the world. Usually you would create some text and add a banner and the link to your dapp. With entity based blogging, a post is an entity, so why should you create an new entity (the new post placeholder) talking about another entity (your dapp)?
+You directly post your dapp address and NOTHING MORE.
+5. People using the universal standard (reading) will detect the address contained in your log, and the reader will visit AlphaLayer and render on the screen the Augmented Name, the Description, the advertising banner and more...
+
+Example 2:
+
+1. You want to collect donations and you prepare a new empty wallet.
+2. Now you go to AlphaLayer and you just Augment your wallet with a description like: "this is my wallet for donations".
+3. You directly post your wallet address, and people will see the description, pulled in real time from the central open db.
+
+This approach is so open and powerfull that is going to change the way we do things.
+At some point, with the right TEMPLATING strategy, you may be able to post a SLOT MACHINE directly in your blog (just a another example), and see it shared by millions people playing it in real time inside a social stream of posts.
+
+This is an open world, there aren't rules.
+Due to security problems there may be limitations at the beginning, we just have to learn how to build things in the right way! There are going to be tons of dapps purposely built in order to serve the Cloud of Blogs, and to exploit the traffic and the money that is going to produce. 
+
+Are you a developer?
+Whay don't you take the cloud of blogs and try to transform it into a real social network?
+Why not a huge market for vegetables?
+Why not a platform for sharing or crowdfunding?
+It's open.
+
+The plan BEHIND BlockLog is to give a skin to all this and to make it modular.
+What's hidden IN FRONT of BlockLog is something bigger that is going to be disclosed by the developers of the world step by step, and it is going to grow, since nothing can be deleted, and access is free.
+
+# 
+
 A maximum cap of 1M is established from the beginning of the ICO.
 Attention: once the ICO reaches 200k, assuming the distribution of coins is fair (not all coins are owned by only one whale) the ICO will close.
 Basically the plan is to get 200k, but in case the distribution isn't fair the ICO will be ongoing.
