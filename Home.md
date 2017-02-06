@@ -1,6 +1,6 @@
 Welcome to the BLOCKLOG wiki!
 
-BlokLog is usually introduced to the public as a Blogging Platform. Actually it is much more, and has a basic importance in the managment of future Ethereum Dapps you will interact with.
+BlokLog is usually introduced to the public as a Blogging Platform. Actually it is much more, and has a basic importance in the management of future Ethereum Dapps you will interact with.
 
 **BLOCKLOG:**
 
