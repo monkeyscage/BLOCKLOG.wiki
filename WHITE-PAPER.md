@@ -1,23 +1,23 @@
-Open now your first PERSONAL, AUTONOMOUS, INDEPENDENT, DECENTRALIZED BLOCKLOG Blog, and make your first step with Ethereum into the future of _Decentralized Personal Social Networking_
+Open now your first PERSONAL, AUTONOMOUS, INDEPENDENT, DECENTRALIZED BLOCKLOG Blog, and make your first step with Ethereum into the future of _Decentralized Personal Social Blogging_
 
 BLOCKLOG defines a very simple and Universal Standard for publishing and collecting and sharing informations upon the Ethereum Platform.
 
 BLOCKLOG isn't science-fiction, it is a reality. The Decentralized world we were waiting for is here.
 
-As opposed to big incoming projects willing to take the place of facebook on a decentralized environment, BlockLog follows the philosophy of an open world, where actually there isn't any real blogging platform, nor any real social network: Ethereum is the Blogging Platform, Ethereum is the social Network.
+As opposed to big incoming projects willing to take the place of facebook on a decentralized environment, BlockLog follows the philosophy of an open world, where actually there isn't any real blogging platform, nor any real social network: Ethereum is the Blogging Platform, Ethereum is the Social Network.
 This critical phylosophy assumes Ethereum to be an OPEN DATA platform, and as well an OPEN DAPPS platform, where instead of a moltitude of Dapps competing to each others we build a system more similar to a Unique-Multi-Dapp.
 
 BLOCKLOG transforms Ethereum into an **OPEN** CLOUD OF INDEPENDENT BLOGS
 
 BLOCKLOG is already up and running.
-You can use Toth.xyz in order to create your personal Blog.
+You can use http://toth.blocklog.xyz in order to create your personal Blog.
 
 # 
 
 THE BUSINESS MODEL BEHIND THE ICO
 
 Once we have a growing cloud of Ethereum Entities we can recognize as Blogs and Blogposts (now!), we can start building a NEW FACE for this new world.
-The plan is to allow all blogs to have a "skin": a TOTAL TEMPLATING machine will allow graphics designers to create and sell templates. Blog owners will be able to apply the template with one click, it will be easier than wordpress, and things will be completely autonomous.
+The plan is to allow all blogs to have a "skin": a TOTAL TEMPLATING machine will allow graphics designers to create and sell templates. Blog owners will be able to apply the template with one click, it will be easier than Wordpress, and things will be completely autonomous.
 
 Blocklog introduces a universal standard where Blogs and Blog-Posts (dapps and wallets as well!) are the same kind of Ethereum Entity (they must have a recognizable owner: _address public owner;_).
 Thanks to this standard, there won't be any difference between assigning a template to a blog or assigning a template to a single post.
