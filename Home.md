@@ -90,7 +90,7 @@ Later, once swarm will be accessible, your blog will be ready to deposit your po
 At the moment, while everything is transforming around us, BLOCKLOG already offers you a basic solution.
 
 BlockLog is going to integrate a TOTAL TEMPLATING PHYLOSOPHY interface, according to which all blogs and all posts and, more generally, all Etherum Entities will have a chance to get a "visual skin".
-An ICO is going to be launched at the end of February 2017.
+An ICO is going to be launched at the beginning of March 2017.
 
 Open now your first PERSONAL, AUTONOMOUS, INDEPENDENT, DECENTRALIZED BLOCKLOG Blog, and make your first step with me into the future.
 
