@@ -1,3 +1,10 @@
+EDIT: see FINAL VERSION HERE:
+
+[FINAL WHITEPAPER FOR USERS](http://blocklog.xyz/BLOCKLOG%20whitepaper%20for%20USERS.pdf)
+
+
+
+
 Open now your first PERSONAL, AUTONOMOUS, INDEPENDENT, DECENTRALIZED BLOCKLOG Blog, and make your first step with Ethereum into the future of _Decentralized Personal Social Blogging_
 
 BLOCKLOG defines a very simple and Universal Standard for publishing and collecting and sharing informations upon the Ethereum Platform.
