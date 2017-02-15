@@ -1,0 +1,1 @@
+Instructions here: http://blocklog.xyz/CREATE-A-POST-ON-BLOCKLOG.pdf
