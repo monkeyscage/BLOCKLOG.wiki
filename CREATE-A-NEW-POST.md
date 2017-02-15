@@ -1,11 +1,6 @@
 PDF VERSION: http://blocklog.xyz/CREATE-A-POST-ON-BLOCKLOG.pdf
 
-This document assumes you to have a Universal BLOCKLOG BLOG on the Ethereum Platform
-
-IF you don't have one please refer to:
-
-https://github.com/monkeyscage/BLOCKLOG/wiki/Create-your-Blog
-
+# 
 
 
 **STEP 1**
