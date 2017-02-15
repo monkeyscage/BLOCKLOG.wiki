@@ -1,6 +1,8 @@
 To create a standard Free Blog and to automatically index it at BLOCKLOG:
 
-http://thot.blocklog.xyz
+Instructions here: http://blocklog.xyz/THOT-HOW-TO.pdf
+
+GENERATOR HERE: http://thot.blocklog.xyz
 
 
 
