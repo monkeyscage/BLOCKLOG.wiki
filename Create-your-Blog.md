@@ -7,7 +7,7 @@ GENERATOR HERE: http://thot.blocklog.xyz
 
 
 
-
+# 
 
 To manually create a Blog without indexing it:
 
